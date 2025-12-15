@@ -2,8 +2,12 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'Lyzr Cost Calculator',
+  description: 'Calculate optimal agent architecture and estimated Lyzr platform credits',
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+  },
 }
 
 export default function RootLayout({
@@ -12,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className="dark">
       <body suppressHydrationWarning>{children}</body>
     </html>
   )
